@@ -48,25 +48,73 @@ AION은 **AI Always-ON**, 항상 켜져 있는 AI라는 뜻입니다.
 
 ## 기술 스택
 
-| 분야 | 사용 기술 |
-|---|---|
-| **Android** | Kotlin, Jetpack Compose, CameraX, Retrofit |
-| **AI** | MediaPipe, TensorFlow Lite |
-| **Watch** | Wear OS, Health Services |
-| **Server** | Django, Django REST Framework, PostgreSQL (Neon), Render |
-| **Firebase** | Authentication, Firestore, Cloud Messaging |
+**Android**
+
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
+<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+<img src="https://img.shields.io/badge/CameraX-3DDC84?style=flat-square&logo=android&logoColor=white" alt="CameraX">
+<img src="https://img.shields.io/badge/Retrofit-48B983?style=flat-square&logo=square&logoColor=white" alt="Retrofit">
+
+**AI**
+
+<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white" alt="MediaPipe">
+<img src="https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow Lite">
+
+**Watch**
+
+<img src="https://img.shields.io/badge/Wear%20OS-4285F4?style=flat-square&logo=wearos&logoColor=white" alt="Wear OS">
+<img src="https://img.shields.io/badge/Health%20Services-EA4335?style=flat-square" alt="Health Services">
+
+**Server**
+
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django">
+<img src="https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=flat-square&logo=django&logoColor=white" alt="Django REST Framework">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Neon-00A98F?style=flat-square&logo=neon&logoColor=white" alt="Neon">
+<img src="https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white" alt="Render">
+
+**Firebase**
+
+<img src="https://img.shields.io/badge/Authentication-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Authentication">
+<img src="https://img.shields.io/badge/Firestore-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firestore">
+<img src="https://img.shields.io/badge/Cloud%20Messaging-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Cloud Messaging">
 
 ## 팀원
 
-<img src="https://raw.githubusercontent.com/SWU-Capstone-AION/.github/main/profile/images/team.png" alt="AION 팀원 소개" width="100%">
-
-| 이름 | 역할 | GitHub |
-|---|---|---|
-| **장민지** (팀장) | PM, UX/UI Designer, Back-End Developer | [@wkdalswlwkd](https://github.com/wkdalswlwkd) |
-| **고은서** | PM, Android Developer | [@goeunseogo](https://github.com/goeunseogo) |
-| **문정아** | UX/UI Designer, AI/ML Developer | - |
-| **이제은** | Android Developer, AI/ML Developer | [@jeeun-swu](https://github.com/jeeun-swu) |
-| **이지연** | Android Developer, Back-End Developer | [@jiyeoniii](https://github.com/jiyeoniii) |
+<table>
+  <tr>
+    <td align="center" valign="top" width="20%">
+      <img src="https://raw.githubusercontent.com/SWU-Capstone-AION/.github/main/profile/images/team/minji.png" alt="장민지" width="110"><br>
+      <b>장민지</b> (팀장)<br>
+      <sub>PM<br>UX/UI Designer<br>Back-End Developer</sub><br>
+      <a href="https://github.com/wkdalswlwkd"><sub>@wkdalswlwkd</sub></a>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="https://raw.githubusercontent.com/SWU-Capstone-AION/.github/main/profile/images/team/eunseo.png" alt="고은서" width="110"><br>
+      <b>고은서</b><br>
+      <sub>PM<br>Android Developer</sub><br>
+      <a href="https://github.com/goeunseogo"><sub>@goeunseogo</sub></a>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="https://raw.githubusercontent.com/SWU-Capstone-AION/.github/main/profile/images/team/jeongah.png" alt="문정아" width="110"><br>
+      <b>문정아</b><br>
+      <sub>UX/UI Designer<br>AI/ML Developer</sub><br>
+      <a href="https://github.com/Jeonga322"><sub>@Jeonga322</sub></a>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="https://raw.githubusercontent.com/SWU-Capstone-AION/.github/main/profile/images/team/jeeun.png" alt="이제은" width="110"><br>
+      <b>이제은</b><br>
+      <sub>Android Developer<br>AI/ML Developer</sub><br>
+      <a href="https://github.com/jeeun-swu"><sub>@jeeun-swu</sub></a>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="https://raw.githubusercontent.com/SWU-Capstone-AION/.github/main/profile/images/team/jiyeon.png" alt="이지연" width="110"><br>
+      <b>이지연</b><br>
+      <sub>Android Developer<br>Back-End Developer</sub><br>
+      <a href="https://github.com/jiyeoniii"><sub>@jiyeoniii</sub></a>
+    </td>
+  </tr>
+</table>
 
 ## 저장소
 
